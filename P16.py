@@ -1,0 +1,6 @@
+G=6.67*10**(-11)
+M1=int(input("Mass of object1:"))
+M2=int(input("Mass of object2:"))
+R=int(input("Distance between two objects:"))
+F=(G*M1*M2)/(R**2)
+print("GRAVITATIONAL FORCE:",F)

@@ -1,0 +1,35 @@
+#NESTED CLASS
+'''class Outer:
+    def __init__(self):
+        print("Outer class constructor called")
+    def display(self):
+        print("This is display method")
+    class Inner:
+        def __init__(self):
+            print("Inner constructor called")
+        def show(self):
+            print("This is show method")
+
+obj=Outer()
+in1=obj.Inner() #CREATING INNER CLASS OBJECT
+in1.show()
+obj.display()'''
+
+class student:
+    def __init__(self,name,roll,dd,mm,yy):
+        self.name=name
+        self.roll=roll
+        self.dob=self.DOB(dd,mm,yy)
+        
+    def display(self):
+        print(f"name is {self.name} and roll is {self.roll}")
+        self.dob.display() #CALLING INNER CLASS METHOD
+    class DOB:
+        def __init__(self,dd,mm,yy):
+            self.date=dd
+            self.month=mm
+            self.year=yy
+        def display(self):
+            print(f"Date of birth:{self.date}/{self.month}/{self.year}")
+s1=student("Ajay",101,26,3,1999)
+s1.display()

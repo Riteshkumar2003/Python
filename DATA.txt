@@ -1,0 +1,4 @@
+('RITESH KUMAR', '9931208665', 'MALE', '6262173362', 'PAYTM', 1)
+('VIVEK', '99999999', 'MALE', 'NONE', 'PAYTM', 1)
+('SANAT', 'NA', 'N', 'N', 'N', 0)
+('SANAT', 'NA', 'N', 'N', 'N', 1)
